@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(205, 199, 199);
+    font-family:cursive;
+}
+
+h1{
+    margin-top: 20px;
+    font-size: 3em;
+    letter-spacing: 1px;
+    text-shadow: 2px 3px 4px 2px black;
+}
+
+.container{
+    width: 600px;
+    height: 530px;
+    margin-top: 200px;
+    padding: 25px;
+    border-radius: 40px;
+    background-color: rgb(181, 175, 175);
+    box-shadow: 1px 3px 10px 2px gray;
+
+}
+
+.btns{
+    margin-top: 60px;
+    display: flex;
+    justify-content:space-evenly;
+}
+
+button{
+    font-size:3em;
+    border-radius: 50%;
+    padding: 18px;
+    border: none;
+}
+
+#rock{
+    background-color:#a05b9e;
+    border: 2px solid rgb(119, 116, 116);
+}
+
+#paper{
+    background-color:#97c258;
+    border: 2px solid rgb(119, 116, 116);
+}
+
+#scissor{
+    background-color:#00919c;
+    border: 2px solid rgb(119, 116, 116);
+}
+
+#rock:hover{
+    box-shadow: 1px 2px 5px 1px;
+}
+
+#paper:hover{
+    box-shadow: 1px 2px 5px 1px;
+}
+
+#scissor:hover{
+    box-shadow: 1px 2px 5px 1px;
+}
+
+#score{
+    margin-top: 60px;
+    font-weight: bold;
+    font-size: 1.5em;
+    letter-spacing: 1px;
+}
+
+#result{
+    margin-top: 60px;
+    font-size: 1.5em;
+
+}
